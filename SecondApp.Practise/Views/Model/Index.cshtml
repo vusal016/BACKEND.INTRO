@@ -1,0 +1,11 @@
+﻿@model List<Model>
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>
+            <a href="/Car/index?modelId=@item.Id">
+
+            </a>
+        </li>
+    }
+</ul>
