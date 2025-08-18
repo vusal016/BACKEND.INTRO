@@ -3,8 +3,8 @@
     @foreach (var item in Model)
     {
         <li>
-            <a href="/Car/index?modelId=@item.Id">
-
+            <a asp-controller="Car" asp-action="Index" asp-route-ModelId="@item.Id">
+                @item.Name
             </a>
         </li>
     }

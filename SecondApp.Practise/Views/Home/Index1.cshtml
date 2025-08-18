@@ -3,7 +3,7 @@
     @foreach (var item in Model)
     {
         <li>
-            <a href="/car/detail/@carId">
+            <a href="/car/detail/@item.Id">
                 @item.Id @item.Name @item.ModelId
             </a>
         </li>

@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BackendInto1", "BackendInto
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecondApp.Practise", "SecondApp.Practise\SecondApp.Practise.csproj", "{5C1BA919-9F4D-4A0E-921B-89579A428B1A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MentorApp1", "MentorApp1\MentorApp1.csproj", "{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{5C1BA919-9F4D-4A0E-921B-89579A428B1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5C1BA919-9F4D-4A0E-921B-89579A428B1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5C1BA919-9F4D-4A0E-921B-89579A428B1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -3,48 +3,111 @@
   "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\mentorapp1\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7958B7FE-1A02-4737-8DFA-9479CAC90BD8}|MentorApp1\\MentorApp1.csproj|solutionrelative:mentorapp1\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\Mentor\\Mentor\\pricing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\model\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\model\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\models\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\models\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\models\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\models\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E6BF97D6-7777-4B5D-9639-45B225F11FA5}|BackendInto1\\BackendInto1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\backendinto1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -53,14 +116,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E6BF97D6-7777-4B5D-9639-45B225F11FA5}|BackendInto1\\BackendInto1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\backendinto1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{E6BF97D6-7777-4B5D-9639-45B225F11FA5}|BackendInto1\\BackendInto1.csproj|solutionrelative:backendinto1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\secondapp.practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C1BA919-9F4D-4A0E-921B-89579A428B1A}|SecondApp.Practise\\SecondApp.Practise.csproj|solutionrelative:secondapp.practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E6BF97D6-7777-4B5D-9639-45B225F11FA5}|BackendInto1\\BackendInto1.csproj|c:\\users\\user\\onedrive\\desktop\\pb305\\backend.intro\\backendinto1\\views\\homecontroller1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -98,158 +153,202 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\_ViewImports.cshtml",
+              "RelativeToolTip": "MentorApp1\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T09:01:18.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MentorApp1\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T09:00:29.222Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index1.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index1.cshtml",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Home\\Index1.cshtml",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index1.cshtml",
-              "RelativeToolTip": "SecondApp.Practise\\Views\\Home\\Index1.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T14:10:32.734Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CarController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\CarController.cs",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Controllers\\CarController.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\CarController.cs",
-              "RelativeToolTip": "SecondApp.Practise\\Controllers\\CarController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T14:04:32.657Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Car.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Car.cs",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Car.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Car.cs",
-              "RelativeToolTip": "SecondApp.Practise\\Models\\Car.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T14:02:55.891Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Model\\Index.cshtml",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Model\\Index.cshtml",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Model\\Index.cshtml",
-              "RelativeToolTip": "SecondApp.Practise\\Views\\Model\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T13:58:13.024Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Model.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Model.cs",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Model.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Model.cs",
-              "RelativeToolTip": "SecondApp.Practise\\Models\\Model.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Title": "HomeVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\ViewModels\\HomeVm.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\ViewModels\\HomeVm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\ViewModels\\HomeVm.cs",
+              "RelativeToolTip": "MentorApp1\\ViewModels\\HomeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T13:46:14.496Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ModelController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\ModelController.cs",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Controllers\\ModelController.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\ModelController.cs",
-              "RelativeToolTip": "SecondApp.Practise\\Controllers\\ModelController.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAwAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T13:36:52.657Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "BackendInto1\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\appsettings.Development.json",
-              "RelativeToolTip": "BackendInto1\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-14T13:34:35.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "SecondApp.Practise\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T13:28:30.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "SecondApp.Practise\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T13:25:49.771Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "SecondApp.Practise\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T13:14:39.795Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Marka.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Marka.cs",
-              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Marka.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Marka.cs",
-              "RelativeToolTip": "SecondApp.Practise\\Models\\Marka.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T13:13:47.644Z",
+              "WhenOpened": "2025-08-18T08:56:22.392Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Pricing\\Index.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\Views\\Pricing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Pricing\\Index.cshtml",
+              "RelativeToolTip": "MentorApp1\\Views\\Pricing\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:38:11.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "MentorApp1\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:37:39.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MentorApp1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T16:38:02.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MentorApp1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T19:52:51.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MentorApp1\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MentorApp1\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T19:23:30.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Models\\Hero.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\Models\\Hero.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Models\\Hero.cs",
+              "RelativeToolTip": "MentorApp1\\Models\\Hero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T16:28:02.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MentorAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Data\\MentorAppDbContext.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\Data\\MentorAppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Data\\MentorAppDbContext.cs",
+              "RelativeToolTip": "MentorApp1\\Data\\MentorAppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T16:37:24.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Program.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Program.cs",
+              "RelativeToolTip": "MentorApp1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T19:39:55.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MentorApp1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\MentorApp1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MentorApp1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T16:48:48.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pricing.html",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Mentor\\Mentor\\pricing.html",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\Mentor\\Mentor\\pricing.html",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Mentor\\Mentor\\pricing.html",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\Mentor\\Mentor\\pricing.html",
+              "ViewState": "AgIAAF0AAAAAAAAAAIBJwG0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-16T21:45:56.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SecondApp.Practise\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T13:25:49.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ModelController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\ModelController.cs",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Controllers\\ModelController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\ModelController.cs",
+              "RelativeToolTip": "SecondApp.Practise\\Controllers\\ModelController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:36:52.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Shared\\_Layout.cshtml",
@@ -257,38 +356,155 @@
               "RelativeToolTip": "SecondApp.Practise\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T12:56:26.423Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T12:56:26.423Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Model\\Index.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Model\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Model\\Index.cshtml",
+              "RelativeToolTip": "SecondApp.Practise\\Views\\Model\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T13:58:13.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\CarController.cs",
+              "RelativeToolTip": "SecondApp.Practise\\Controllers\\CarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:04:32.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "SecondApp.Practise\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Controllers\\HomeController.cs",
               "RelativeToolTip": "SecondApp.Practise\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBEAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T12:54:57.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T12:54:57.046Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Car.cs",
+              "RelativeToolTip": "SecondApp.Practise\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:02:55.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Marka.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Marka.cs",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Marka.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Marka.cs",
+              "RelativeToolTip": "SecondApp.Practise\\Models\\Marka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:13:47.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Model.cs",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Models\\Model.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Models\\Model.cs",
+              "RelativeToolTip": "SecondApp.Practise\\Models\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:46:14.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SecondApp.Practise\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T13:28:30.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index1.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Views\\Home\\Index1.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Views\\Home\\Index1.cshtml",
+              "RelativeToolTip": "SecondApp.Practise\\Views\\Home\\Index1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T14:10:32.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\appsettings.json",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\appsettings.json",
+              "RelativeToolTip": "SecondApp.Practise\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T14:40:17.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Program.cs",
               "RelativeDocumentMoniker": "SecondApp.Practise\\Program.cs",
               "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Program.cs",
               "RelativeToolTip": "SecondApp.Practise\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAkAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T12:53:02.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T12:53:02.664Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 26,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SecondApp.Practise\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\SecondApp.Practise\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SecondApp.Practise\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T14:44:34.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BackendInto1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\appsettings.Development.json",
+              "RelativeToolTip": "BackendInto1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T13:34:35.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "BackendInto1\\Views\\_ViewImports.cshtml",
@@ -296,12 +512,11 @@
               "RelativeToolTip": "BackendInto1\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T04:18:31.403Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T04:18:31.403Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 29,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Views\\HomeController1\\Index.cshtml",
               "RelativeDocumentMoniker": "BackendInto1\\Views\\HomeController1\\Index.cshtml",
@@ -309,12 +524,11 @@
               "RelativeToolTip": "BackendInto1\\Views\\HomeController1\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T04:17:13.01Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T04:17:13.01Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 33,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "BackendInto1\\Views\\Shared\\_Layout.cshtml",
@@ -326,7 +540,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 34,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Models\\Student.cs",
               "RelativeDocumentMoniker": "BackendInto1\\Models\\Student.cs",
@@ -338,7 +552,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 32,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "BackendInto1\\Controllers\\HomeController.cs",
@@ -350,7 +564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 30,
               "Title": "HomeController1.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Controllers\\HomeController1.cs",
               "RelativeDocumentMoniker": "BackendInto1\\Controllers\\HomeController1.cs",
@@ -358,12 +572,11 @@
               "RelativeToolTip": "BackendInto1\\Controllers\\HomeController1.cs",
               "ViewState": "AgIAABcAAAAAAAAAAADwvxsAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T04:08:22.708Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T04:08:22.708Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 31,
               "Title": "HomeVm.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\ViewModels\\HomeVm.cs",
               "RelativeDocumentMoniker": "BackendInto1\\ViewModels\\HomeVm.cs",
@@ -375,7 +588,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 35,
               "Title": "Group.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Pb305\\Backend.Intro\\BackendInto1\\Models\\Group.cs",
               "RelativeDocumentMoniker": "BackendInto1\\Models\\Group.cs",

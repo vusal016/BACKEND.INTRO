@@ -17,8 +17,5 @@ namespace SecondApp.Practise.Controllers
         {
             return View(markas);
         }
-
-     
-
     }
 }

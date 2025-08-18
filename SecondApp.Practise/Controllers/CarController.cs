@@ -17,8 +17,9 @@ namespace SecondApp.Practise.Controllers
             return View();
         }
         public IActionResult Detail(int? id)
-        { var car = cars.FirstOrDefault(c => c.Id == id);
-                if (car is null)
+        {
+            var car = cars.FirstOrDefault(c => c.Id == id);
+            if (car is null)
             {
                 return NotFound();
             }
